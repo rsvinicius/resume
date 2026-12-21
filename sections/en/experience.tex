@@ -5,25 +5,26 @@
     {Trustly}{Jan. 2026 -- Present}
     {Software Engineer}{}
     \resumeItemListStart
-      \resumeItem{Engineered and maintained core Java B2B merchant billing and financial settlement pipelines processing multi-billion-dollar transaction volume (+\$100B), ensuring financial data integrity through automated reconciliation and robust batch execution.}
-      \resumeItem{Designed mass financial reporting and automated reconciliation pipelines using Spring Batch and Quartz Scheduler, extracting and consolidating millions of daily transaction records.}
-      \resumeItem{Engineered low-memory file streaming mechanisms (PDF, ZIP, CSV), integrating AWS S3, AWS Lambda, and automated secure SFTP delivery to partner financial institutions.}
-      \resumeItem{Served as onboarding buddy and mentor for new hires, accelerating technical ramp-up across backoffice systems.}
+      \resumeItem{Took technical ownership of billing (Java, Spring Batch, Quartz), extending and shipping a settlement/reconciliation reporting pipeline with retries and on-demand generation, enabling new merchants to adopt a new settlement model.}
+      \resumeItem{Implemented a billing control that protected tens of thousands of dollars per month in contracted revenue.}
+      \resumeItem{Fixed a discount calculation bug, eliminating tens of thousands of dollars per month in incorrect charges.}
+      \resumeItem{Developed Java services for Backoffice, B2C Consumer Portal, and Consumer Gateway (API for external chatbots and partners), integrating low-memory streaming (PDF, ZIP, CSV) with other teams' AWS S3, Lambda, and SFTP delivery.}
+      \resumeItem{Helped new engineers reach their first independent deliveries and shared billing knowledge to reduce reliance on a single person.}
     \resumeItemListEnd
 
   \resumeSubheading
     {Alelo Brasil}{May 2021 -- Jan. 2026}
     {Software Engineer}{Mar. 2025 -- Jan. 2026}
     \resumeItemListStart
-      \resumeItem{Scaled core card transaction processing and benefits microservices in Java/Kotlin (Spring Boot), implementing circuit breakers, distributed caching (Redis), and connection pooling to sustain 99.99\% availability during month-end payday traffic spikes (+500M monthly requests, 10M+ users).}
-      \resumeItem{Architected decoupled asynchronous pipelines using ActiveMQ and Spring Batch, refactoring synchronous bottlenecks to eliminate latency spikes during peak retail hours.}
-      \resumeItem{Led technical code reviews and conducted zero-downtime database schema refactoring across high-volume Oracle and MongoDB databases.}
+      \resumeItem{Engineered core B2C card management microservices in Java/Kotlin (Spring Boot) for the Meu Alelo app (card listing, statements, invoices, balance transfers, lock/unlock), using Redis caching, circuit breakers, and connection pooling to sustain 99.99\% availability during payday peaks (10M+ users, 500M+ monthly requests).}
+      \resumeItem{Decoupled synchronous bottlenecks into asynchronous workflows using ActiveMQ and Spring Batch to reduce latency spikes during peak retail and payday traffic.}
+      \resumeItem{Led technical code reviews and executed zero-downtime database schema refactoring across high-volume Oracle and MongoDB databases.}
     \resumeItemListEnd
 
   \resumeSubSubheading
     {Junior Software Engineer}{Nov. 2022 -- Mar. 2025}
     \resumeItemListStart
-      \resumeItem{Developed high-performance REST APIs in Java/Kotlin (Spring Boot) containerized on OpenShift (OCP4) with Azure DevOps CI/CD automation.}
+      \resumeItem{Developed B2C card management REST APIs in Java/Kotlin (Spring Boot), containerized on OpenShift (OCP4) with Azure DevOps CI/CD automation.}
       \resumeItem{Implemented authentication and authorization features (OAuth2, JWT, RBAC) and ensured code quality standards using Detekt, Spotless, SonarQube, and Veracode.}
       \resumeItem{Monitored service health and performance using Datadog, Kibana, and Dynatrace to sustain high operational reliability.}
     \resumeItemListEnd
@@ -31,7 +32,7 @@
   \resumeSubSubheading
     {Software Engineering Intern}{May 2021 -- Nov. 2022}
     \resumeItemListStart
-      \resumeItem{Developed RESTful microservices for the MeuAlelo platform, improving legacy code maintainability and test coverage.}
+      \resumeItem{Developed RESTful microservices for the Meu Alelo platform, improving legacy code maintainability and test coverage.}
       \resumeItem{Monitored application health, analyzed logs, and collaborated in an agile team (Nexus Scrum) to deliver customer-facing features.}
     \resumeItemListEnd
 
