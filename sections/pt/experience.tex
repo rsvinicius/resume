@@ -5,34 +5,35 @@
     {Trustly}{Jan. 2026 -- Presente}
     {Engenheiro de Software}{}
     \resumeItemListStart
-      \resumeItem{Engenharia e sustentação de pipelines em Java para cobrança B2B e liquidação financeira processando volume multibilionário (+\$100B), garantindo a integridade dos dados contábeis por meio de conciliação automatizada e processamento batch resiliente.}
-      \resumeItem{Desenvolvimento de relatórios massivos e reconciliação financeira automatizada com Spring Batch e Quartz Scheduler, consolidando milhões de registros transacionais diários.}
-      \resumeItem{Implementação de streaming de arquivos de baixo consumo de memória (PDF, ZIP, CSV), integrando AWS S3, AWS Lambda e entrega automatizada via SFTP a instituições parceiras.}
-      \resumeItem{Atuação como buddy no onboarding e mentoria técnica de novos engenheiros (new hires), acelerando o ramp-up nos sistemas de backoffice.}
+      \resumeItem{Assumi o ownership técnico de billing (Java, Spring Batch, Quartz), estendendo e levando à produção um pipeline de relatórios de settlement e conciliação com retries e geração sob demanda, viabilizando novos merchants em um novo modelo de settlement.}
+      \resumeItem{Implementei um controle de billing que protegeu dezenas de milhares de dólares por mês em receita contratada.}
+      \resumeItem{Corrigi um bug no cálculo de descontos, eliminando dezenas de milhares de dólares por mês em cobranças incorretas.}
+      \resumeItem{Desenvolvi serviços em Java para Backoffice, Consumer Portal B2C e Consumer Gateway (API para chatbots externos e parceiros), integrando streaming de baixo consumo de memória (PDF, ZIP, CSV) com AWS S3, Lambda e entrega via SFTP de outros times.}
+      \resumeItem{Apoiei novos engenheiros até suas primeiras entregas independentes e compartilhei conhecimento de billing para reduzir a dependência de uma única pessoa.}
     \resumeItemListEnd
 
   \resumeSubheading
     {Alelo Brasil}{Mai. 2021 -- Jan. 2026}
     {Engenheiro de Software}{Mar. 2025 -- Jan. 2026}
     \resumeItemListStart
-      \resumeItem{Escala de microsserviços de processamento de cartões e benefícios em Java/Kotlin (Spring Boot), implementando circuit breakers, cache distribuído (Redis) e pooling de conexões para sustentar 99,99\% de disponibilidade sob picos de tráfego de fechamento de folha (+500M req/mês, 10M+ usuários).}
-      \resumeItem{Arquitetura de microsserviços assíncronos desacoplados com ActiveMQ e Spring Batch, refatorando chamadas síncronas de alta latência para eliminar gargalos em horários de pico comercial.}
-      \resumeItem{Liderança técnica em code reviews e refatoração de esquemas de banco de dados sem downtime em bases Oracle e MongoDB de alto volume.}
+      \resumeItem{Desenvolvi microsserviços core de gestão de cartão B2C em Java/Kotlin (Spring Boot) para o app Meu Alelo (listagem de cartões, extrato, fatura, transferência de saldo e bloqueio/desbloqueio), usando cache em Redis, circuit breakers e pooling de conexões para sustentar 99,99\% de disponibilidade em picos de fechamento de folha (10M+ usuários, 500M+ requisições mensais).}
+      \resumeItem{Desacoplei gargalos síncronos em fluxos assíncronos com ActiveMQ e Spring Batch para reduzir picos de latência em horários de pico comercial e fechamento de folha.}
+      \resumeItem{Conduzi code reviews técnicos e refatorações de schema sem downtime em bases Oracle e MongoDB de alto volume.}
     \resumeItemListEnd
 
   \resumeSubSubheading
     {Engenheiro de Software Júnior}{Nov. 2022 -- Mar. 2025}
     \resumeItemListStart
-      \resumeItem{Desenvolvimento de APIs RESTful de alta performance em Java/Kotlin (Spring Boot) conteinerizadas em OpenShift (OCP4) com automação CI/CD no Azure DevOps.}
-      \resumeItem{Implementação de autenticação e autorização robustas (OAuth2, JWT, RBAC) e garantia de qualidade de código com Detekt, Spotless, SonarQube e Veracode.}
-      \resumeItem{Sustentação de observabilidade e monitoramento de desempenho de aplicações com Datadog, Kibana e Dynatrace.}
+      \resumeItem{Desenvolvi APIs REST de gestão de cartão B2C em Java/Kotlin (Spring Boot), conteinerizadas em OpenShift (OCP4) com automação de CI/CD no Azure DevOps.}
+      \resumeItem{Implementei recursos de autenticação e autorização (OAuth2, JWT, RBAC) e garanti padrões de qualidade de código com Detekt, Spotless, SonarQube e Veracode.}
+      \resumeItem{Monitorei saúde e desempenho dos serviços com Datadog, Kibana e Dynatrace para sustentar alta confiabilidade operacional.}
     \resumeItemListEnd
 
   \resumeSubSubheading
     {Estagiário de Engenharia de Software}{Mai. 2021 -- Nov. 2022}
     \resumeItemListStart
-      \resumeItem{Desenvolvimento e manutenção de microsserviços RESTful para a plataforma MeuAlelo, aprimorando cobertura de testes e manutenibilidade de código legado.}
-      \resumeItem{Monitoramento de integridade e logs de aplicações e atuação ativa em equipe ágil (Nexus Scrum) em entregas contínuas de valor.}
+      \resumeItem{Desenvolvi microsserviços RESTful para o Meu Alelo, melhorando a manutenibilidade de código legado e a cobertura de testes.}
+      \resumeItem{Monitorei saúde e logs das aplicações e colaborei em time ágil (Nexus Scrum) na entrega de funcionalidades ao usuário.}
     \resumeItemListEnd
 
 \resumeSubHeadingListEnd
