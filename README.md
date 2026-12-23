@@ -12,7 +12,7 @@ This repository maintains my professional resume written in **LaTeX (XeTeX)** fo
 
 * 🇺🇸 **English Version (1 page):** [`pdf/Vinicius_Silva_CV_EN.pdf`](pdf/Vinicius_Silva_CV_EN.pdf)
 * 🇧🇷 **Versão em Português (1 página):** [`pdf/Vinicius_Silva_CV_PT.pdf`](pdf/Vinicius_Silva_CV_PT.pdf)
-* 🌐 **Web Portfolio:** [rsvinicius.github.io/portfolio](https://rsvinicius.github.io/portfolio/)
+* 🌐 **Web Portfolio:** [rsvinicius.com](https://rsvinicius.com/)
 
 ---
 
