@@ -7,7 +7,11 @@
 \usepackage[usenames,dvipsnames]{xcolor}
 \usepackage{verbatim}
 \usepackage{enumitem}
-\usepackage[hidelinks]{hyperref}
+\usepackage[hidelinks,unicode]{hyperref}
+\hypersetup{
+  pdftitle={Engenheiro Backend — Java, Kotlin, Spring Boot | Sistemas Distribuídos},
+  pdfauthor={Vinícius Rodrigues Silva}
+}
 \usepackage{geometry}
 \usepackage{fancyhdr}
 \usepackage[brazil]{babel}
@@ -84,8 +88,9 @@
 % Header
 \begin{center}
     {\Huge Vinícius Rodrigues Silva} \\ \vspace{2pt}
-    {\large Engenheiro Backend} \\ \vspace{3pt}
+    {\large Engenheiro Backend \textemdash{} Java, Kotlin, Spring Boot \textbar{} Sistemas Distribuídos} \\ \vspace{3pt}
     \small
+    Rio Verde, Brasil (UTC-3) \textperiodcentered{} Disponível para vagas remotas internacionais \\
     \href{mailto:vrodrigues.code@gmail.com}{vrodrigues.code@gmail.com} \enspace\textbar{}\enspace
     \href{https://rsvinicius.com/}{rsvinicius.com} \enspace\textbar{}\enspace
     \href{https://www.linkedin.com/in/rs-vinicius/}{linkedin.com/in/rs-vinicius} \enspace\textbar{}\enspace
@@ -93,10 +98,12 @@
 \end{center}
 \vspace{-6pt}
 
-% Sections
+\section{Resumo}
+{\small Engenheiro backend com experiência em APIs REST e microsserviços distribuídos para plataformas B2C de grande escala. Desenvolvi serviços de gestão de cartões na Alelo e hoje respondo tecnicamente pelo billing de merchants e pelos relatórios de liquidação e conciliação na Trustly.\par}
+
+\input{sections/pt/skills}
 \input{sections/pt/experience}
 \input{sections/pt/education}
 \input{sections/pt/projects}
-\input{sections/pt/skills}
 
 \end{document}

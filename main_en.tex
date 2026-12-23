@@ -7,7 +7,11 @@
 \usepackage[usenames,dvipsnames]{xcolor}
 \usepackage{verbatim}
 \usepackage{enumitem}
-\usepackage[hidelinks]{hyperref}
+\usepackage[hidelinks,unicode]{hyperref}
+\hypersetup{
+  pdftitle={Backend Engineer — Java, Kotlin, Spring Boot | Distributed Systems},
+  pdfauthor={Vinícius Rodrigues Silva}
+}
 \usepackage{geometry}
 \usepackage{fancyhdr}
 \usepackage[english]{babel}
@@ -84,8 +88,9 @@
 % Header
 \begin{center}
     {\Huge Vinícius Rodrigues Silva} \\ \vspace{2pt}
-    {\large Backend Engineer} \\ \vspace{3pt}
+    {\large Backend Engineer \textemdash{} Java, Kotlin, Spring Boot \textbar{} Distributed Systems} \\ \vspace{3pt}
     \small
+    Rio Verde, Brazil (UTC-3) \textperiodcentered{} Open to international remote \\
     \href{mailto:vrodrigues.code@gmail.com}{vrodrigues.code@gmail.com} \enspace\textbar{}\enspace
     \href{https://rsvinicius.com/}{rsvinicius.com} \enspace\textbar{}\enspace
     \href{https://www.linkedin.com/in/rs-vinicius/}{linkedin.com/in/rs-vinicius} \enspace\textbar{}\enspace
@@ -93,10 +98,12 @@
 \end{center}
 \vspace{-6pt}
 
-% Sections
+\section{Summary}
+{\small Backend engineer with experience building distributed REST APIs and microservices for high-scale consumer platforms. Built core card services at Alelo and now own merchant billing and settlement and reconciliation reporting at Trustly.\par}
+
+\input{sections/en/skills}
 \input{sections/en/experience}
 \input{sections/en/education}
 \input{sections/en/projects}
-\input{sections/en/skills}
 
 \end{document}
